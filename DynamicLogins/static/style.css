@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    padding: 30px;
+}
+
+.container {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.topper {
+    background-color: #4CAF50;
+}
+
+.needs-improvement {
+    background-color: #f44336;
+}
+
+.on-track {
+    background-color: #2196F3;
+}
+
+.message {
+    font-size: 18px;
+    margin-top: 15px;
+}
